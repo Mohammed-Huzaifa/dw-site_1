@@ -1,8 +1,7 @@
 import { MobileHome } from "@/sections/home-mobile";
-import { HowIWorkMobile } from "@/sections/how-i-work-mobile";
-import { CaseStudiesMobile } from "@/sections/case-studies-mobile";
-import { SkillsMobile } from "@/sections/skills-mobile";
-import { AboutMeMobile } from "@/sections/about-me-mobile";
+import { AboutUsMobile } from "@/sections/about-us-mobile";
+import { SolutionsMobile } from "@/sections/solutions-mobile"; 
+import { WhyUsMobile } from "@/sections/why-us-mobile";
 import { MobileFooter } from "@/sections/footer-mobile";
 import { Sidebar } from "@/components/navigation/sidebar/sidebar";
 import { ProgressiveBlur } from "@/components/ui/progressive-blur";
@@ -24,16 +23,13 @@ export function MobileHomePage() {
       <MobileHome />
       
       {/* Mobile How I Work Section */}
-      <HowIWorkMobile />
+      <AboutUsMobile />
       
       {/* Mobile Case Studies Section */}
-      <CaseStudiesMobile />
-
-      {/* Mobile Skills Section */}
-      <SkillsMobile />
+      <SolutionsMobile />
 
       {/* Mobile About Me Section */}
-      <AboutMeMobile />
+      <WhyUsMobile />
 
       {/* Mobile Footer Section */}
       <MobileFooter />

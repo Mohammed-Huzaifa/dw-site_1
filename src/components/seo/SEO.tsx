@@ -24,21 +24,24 @@ interface SEOProps {
 }
 
 export const SEO: FC<SEOProps> = ({
-  title = "Stavros Symeonidis - Patent-Winning Full-Stack Developer",
-  description = "Patent-winning full-stack developer specializing in AI automation, enterprise solutions, and production-ready systems. Building streamlined operations with React, TypeScript, Python, and cutting-edge AI technologies.",
-  keywords = "Stavros Symeonidis, Full-Stack Developer, AI Developer, React Developer, TypeScript, Python, Machine Learning, Patent Winner, CTO, AI Automation, Enterprise Solutions",
-  author = "Stavros Symeonidis",
-  image = "https://www.stavrossymeonidis.dev/og-image.jpg",
-  url = "https://www.stavrossymeonidis.dev",
+  // Updated default values to DigiWorks AI branding
+  title = "DigiWorks AI | The Future of Business",
+  description = "Deploy specialized AI Coworkers that integrate seamlessly to launch and scale intelligent automation enterprise-wide. Building streamlined operations with React, TypeScript, Python, and cutting-edge AI technologies.",
+  keywords = "DigiWorks AI, AI Automation, Enterprise Solutions, Full-Stack Development, React, TypeScript, Python, Machine Learning, Automation, CTO, AI Coworkers",
+  author = "DigiWorks AI", // Changed author name
+  image = "https://www.digiworks.ai/og-image.jpg", // Changed image URL
+  url = "https://www.digiworks.ai", // Changed URL
   type = "website",
   twitterHandle,
   jsonLd,
   children
 }) => {
   // Construct the full title with branding
-  const fullTitle = title === "Stavros Symeonidis - Patent-Winning Full-Stack Developer" 
+  // The original check has been modified to use the new default title string
+  const fullTitle = title === "DigiWorks AI | The Future of Business"
     ? title 
-    : `${title} | Stavros Symeonidis`;
+    // This is the line that was appending the personal name, now it appends the brand name
+    : `${title} | DigiWorks AI`; 
 
   return (
     <>
@@ -54,7 +57,7 @@ export const SEO: FC<SEOProps> = ({
       <meta property="og:title" content={fullTitle} />
       <meta property="og:description" content={description} />
       <meta property="og:image" content={image} />
-      <meta property="og:site_name" content="Stavros Symeonidis Portfolio" />
+      <meta property="og:site_name" content="DigiWorks AI" /> {/* Changed site name */}
       
       {/* Twitter */}
       <meta name="twitter:card" content="summary_large_image" />

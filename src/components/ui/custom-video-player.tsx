@@ -65,7 +65,7 @@ export function CustomVideoPlayer({
     enabled: true
   });
 
-  const cloudName = import.meta.env.VITE_CLOUDINARY_CLOUD_NAME;
+  const cloudName = "doulsyelj";
   
   // Generate Cloudinary video URL with optimizations
   const videoUrl = `https://res.cloudinary.com/${cloudName}/video/upload/f_auto,q_auto/${publicId}`;

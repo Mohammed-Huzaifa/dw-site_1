@@ -7,10 +7,9 @@ import type { TabProps } from "./types";
 // Mapping from desktop href to section IDs
 const DESKTOP_HREF_TO_SECTION_MAP: Record<string, DesktopSectionId> = {
   '#home': 'home',
-  '#how-i-work': 'how-i-work',
-  '#case-studies': 'case-studies',
-  '#skills': 'skills',
-  '#about-me': 'about-me',
+  '#about-us': 'about-us',
+  '#solutions': 'solutions',
+  '#why-us': 'why-us',
 };
 
 export const Tab = ({ children, setPosition, href, isActive }: TabProps) => {

@@ -7,13 +7,13 @@ export function AvailabilityStatus() {
   useEffect(() => {
     const updateTime = () => {
       const now = new Date();
-      const ukTime = new Intl.DateTimeFormat('en-GB', {
-        timeZone: 'Europe/London',
+      const canadaTime = new Intl.DateTimeFormat('en-CA', { 
+        timeZone: 'America/Toronto', 
         hour: '2-digit',
         minute: '2-digit',
         hour12: false
       }).format(now);
-      setCurrentTime(ukTime);
+      setCurrentTime(canadaTime); 
     };
 
     // Update immediately
@@ -58,7 +58,7 @@ export function AvailabilityStatus() {
       
       {/* Mobile version (< 768px) */}
       <div className="flex items-center gap-2 md:hidden text-xs font-light">
-        <span>UK Based</span>
+        <span>Canada Based</span>
         <span>•</span>
         <span>Available everywhere</span>
         <span>•</span>
@@ -68,12 +68,6 @@ export function AvailabilityStatus() {
       {/* Desktop version (>= 768px) */}
       <div className="hidden md:flex items-center gap-2">
         <span>Available now</span>
-        <span>•</span>
-        <span>UK</span>
-        <span>•</span>
-        <span>{currentTime}</span>
-        <span>•</span>
-        <span>Global projects welcome</span>
       </div>
     </div>
   );

@@ -28,7 +28,7 @@ export function NavBar() {
               opacity: 0,
             }));
           }}
-          className="glass-texture rounded-full flex items-center justify-center gap-2 px-2 py-2 relative"
+          className="glass-texture bg-metallic-gradient rounded-full flex items-center justify-center gap-2 px-2 py-2 relative"
         >
           {navigationItems.map((item) => (
             <Tab 

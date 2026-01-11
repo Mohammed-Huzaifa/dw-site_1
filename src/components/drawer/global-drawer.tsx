@@ -132,7 +132,7 @@ export function GlobalDrawer() {
               
               {!isSubmitSuccessful && (
                 <p className="text-sm leading-relaxed text-muted-foreground font-body">
-                  Turn your vision into reality with a partner who truly understands what your business needs.
+                  Turn your vision into reality with coworkers built to deliver immediate business value.
                 </p>
               )}
             </DrawerHeader>
@@ -208,7 +208,7 @@ export function GlobalDrawer() {
                   </label>
                   <textarea
                     name="message"
-                    placeholder="Tell me about your project..."
+                    placeholder="Tell us about your agent requirements..."
                     required
                     className="w-full px-4 py-3 bg-background border border-border rounded-lg font-body text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-ring transition-colors resize-none h-28 sm:h-36"
                   />

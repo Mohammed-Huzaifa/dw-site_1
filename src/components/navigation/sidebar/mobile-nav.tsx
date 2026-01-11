@@ -10,10 +10,9 @@ interface MobileNavProps {
 // Mapping from mobile href to section IDs
 const MOBILE_HREF_TO_SECTION_MAP: Record<string, MobileSectionId> = {
   '#home-mobile': 'home-mobile',
-  '#how-i-work-mobile': 'how-i-work-mobile',
-  '#case-studies-mobile': 'case-studies-mobile',
-  '#skills-mobile': 'skills-mobile',
-  '#about-me-mobile': 'about-me-mobile',
+  '#about-us-mobile': 'about-us-mobile',
+  '#solutions-mobile': 'solutions-mobile',
+  '#why-us-mobile': 'why-us-mobile',
 };
 
 export function MobileNav({ onNavigationClick }: MobileNavProps) {

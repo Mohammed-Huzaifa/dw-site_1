@@ -1,28 +1,18 @@
 export const getPersonStructuredData = () => ({
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Stavros Symeonidis",
-    "url": "https://www.stavrossymeonidis.dev",
-    "image": "https://www.stavrossymeonidis.dev/graph-profile-dev.jpg",
+    "@type": "Organization", // Changed type from Person to Organization
+    "name": "DigiWorks AI",
+    "url": "https://www.digiworks.ai",
+    "logo": "https://www.digiworks.ai/logo.png", // Added logo for Organization
     "sameAs": [
-      "https://www.linkedin.com/in/stav-symeonidis/",
-      "https://github.com/techaras"
+      "https://www.linkedin.com/company/digiworks-ai", // Placeholder LinkedIn
+      "https://github.com/digiworks-ai" // Placeholder GitHub
     ],
-    "jobTitle": "Full-Stack Developer & CTO",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "Independent Consultant"
+    "description": "Deploy specialized AI Coworkers that integrate seamlessly to launch and scale intelligent automation enterprise-wide.",
+    "founder": { // Retained a structure to acknowledge the founder, if needed
+        "@type": "Person",
+        "name": "Stavros Symeonidis"
     },
-    "description": "Patent-winning full-stack developer specializing in AI automation and enterprise solutions",
-    "alumniOf": {
-      "@type": "EducationalOrganization",
-      "name": "AI Forge"
-    },
-    "award": [
-      "AI Patent Winner 2023 - IP Hatch",
-      "AI Forge Cohort 5 Alumnus",
-      "Sky Labs Finalist 2022"
-    ],
     "knowsAbout": [
       "Artificial Intelligence",
       "Machine Learning",
@@ -37,18 +27,18 @@ export const getPersonStructuredData = () => ({
   export const getWebSiteStructuredData = () => ({
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "name": "Stavros Symeonidis Portfolio",
-    "url": "https://www.stavrossymeonidis.dev",
-    "description": "Portfolio of Stavros Symeonidis - Patent-winning full-stack developer",
-    "publisher": {
-      "@type": "Person",
-      "name": "Stavros Symeonidis"
+    "name": "DigiWorks AI | The Future of Business",
+    "url": "https://www.digiworks.ai",
+    "description": "Deploy specialized AI Coworkers that integrate seamlessly to launch and scale intelligent automation enterprise-wide.",
+    "publisher": { // Changed publisher to the Organization
+      "@type": "Organization",
+      "name": "DigiWorks AI"
     },
     "potentialAction": {
       "@type": "SearchAction",
       "target": {
         "@type": "EntryPoint",
-        "urlTemplate": "https://www.stavrossymeonidis.dev/?search={search_term_string}"
+        "urlTemplate": "https://www.digiworks.ai/?search={search_term_string}" // Updated URL
       },
       "query-input": "required name=search_term_string"
     }
@@ -57,10 +47,10 @@ export const getPersonStructuredData = () => ({
   export const getServiceStructuredData = () => ({
     "@context": "https://schema.org",
     "@type": "Service",
-    "serviceType": "Software Development",
-    "provider": {
-      "@type": "Person",
-      "name": "Stavros Symeonidis"
+    "serviceType": "AI Automation & Enterprise Software Development", // Updated service type
+    "provider": { // Changed provider to the Organization
+      "@type": "Organization",
+      "name": "DigiWorks AI"
     },
     "areaServed": {
       "@type": "Place",
@@ -68,7 +58,7 @@ export const getPersonStructuredData = () => ({
     },
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
-      "name": "Development Services",
+      "name": "AI Automation Services", // Updated catalog name
       "itemListElement": [
         {
           "@type": "Offer",
@@ -120,12 +110,12 @@ export const getPersonStructuredData = () => ({
     "image": caseStudy.image,
     "url": caseStudy.url,
     "datePublished": caseStudy.datePublished,
-    "author": {
-      "@type": "Person",
-      "name": "Stavros Symeonidis"
+    "author": { // Changed author to the Organization
+      "@type": "Organization",
+      "name": "DigiWorks AI"
     },
-    "publisher": {
-      "@type": "Person",
-      "name": "Stavros Symeonidis"
+    "publisher": { // Changed publisher to the Organization
+      "@type": "Organization",
+      "name": "DigiWorks AI"
     }
   });

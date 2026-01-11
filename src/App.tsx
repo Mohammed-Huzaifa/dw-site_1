@@ -15,7 +15,7 @@ function DesktopApp() {
     <SmoothScrollProvider>
       <Routes>
         <Route path="/" element={<HomePage />} />
-        <Route path="/case-studies/:slug" element={<CaseStudyDetailPage />} />
+        <Route path="/solutions/:slug" element={<CaseStudyDetailPage />} />
         <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
       </Routes>
     </SmoothScrollProvider>
@@ -26,7 +26,7 @@ function MobileApp() {
   return (
     <Routes>
       <Route path="/" element={<MobileHomePage />} />
-      <Route path="/case-studies/:slug" element={<CaseStudyDetailPage />} />
+      <Route path="/solutions/:slug" element={<CaseStudyDetailPage />} />
       <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
     </Routes>
   );

@@ -11,24 +11,19 @@ export const navigationItems: NavigationItem[] = [
     mobileLink: "#home-mobile"
   },
   {
-    name: "How I Work",
-    link: "#how-i-work",
-    mobileLink: "#how-i-work-mobile"
+    name: "About Us",
+    link: "#about-us",
+    mobileLink: "#about-us-mobile"
   },
   {
-    name: "Case Studies",
-    link: "#case-studies",
-    mobileLink: "#case-studies-mobile"
+    name: "Solutions",
+    link: "#solutions",
+    mobileLink: "#solutions-mobile"
   },
   {
-    name: "Skills",
-    link: "#skills",
-    mobileLink: "#skills-mobile"
-  },
-  {
-    name: "About me",
-    link: "#about-me",
-    mobileLink: "#about-me-mobile"
+    name: "Credibility",
+    link: "#why-us",
+    mobileLink: "#why-us-mobile"
   },
   {
     name: "Contact",

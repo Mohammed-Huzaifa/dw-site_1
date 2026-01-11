@@ -2,8 +2,8 @@ import { SEO } from "@/components/seo/SEO";
 import { getCaseStudyStructuredData } from "@/utils/structured-data";
 import { useParams, Link } from "react-router";
 import { ArrowLeft } from "lucide-react";
-import { DesignPlatformDetail } from "@/sections/case-studies/detail/design-platform-detail";
-import { AdvertisingPlatformDetail } from "@/sections/case-studies/detail/advertising-platform-detail";
+import { RecruitmentAgentDetail } from "@/sections/solutions/detail/recruitment-agent-detail";
+import { LearningAgentDetail } from "@/sections/solutions/detail/learning-agent-detail";
 
 export function CaseStudyDetailPage() {
   const { slug } = useParams<{ slug: string }>();
@@ -11,19 +11,19 @@ export function CaseStudyDetailPage() {
   // Get case study metadata based on slug
   const getCaseStudyMeta = (slug: string | undefined) => {
     switch (slug) {
-      case "design-platform":
+      case "recruitment-agent":
         return {
-          title: "AI Design Platform Case Study",
-          description: "Patent-winning AI-powered design solution for T-shirt brands. Built with Next.js, Three.js, OpenCV, and advanced LLMs.",
-          image: "https://www.stavrossymeonidis.dev/case-studies/design-platform-og.jpg",
+          title: "AI-Powered Autonomous Recruitment Agent",
+          description: "An intelligent system built to solve high turnover and HR inefficiency by autonomously screening resumes.",
+          image: "",
           datePublished: "2024-01-01"
         };
-      case "advertising-platform":
+      case "learning-agent":
         return {
-          title: "Automated Ad Campaign Platform Case Study",
-          description: "Email-powered integration platform transforming Microsoft Forms into automated campaign setups across multiple advertising platforms.",
-          image: "https://www.stavrossymeonidis.dev/case-studies/advertising-platform-og.jpg",
-          datePublished: "2024-06-01"
+          title: "LLM-Powered Personalized Learning Agent Case Study",
+          description: "An AI agent that automates personalized course content generation and provides 24/7 student tutoring, leading to a 35% reduction in student drop-off.",
+          image: "",
+          datePublished: "2024-06-01" 
         };
       default:
         return null;
@@ -35,10 +35,10 @@ export function CaseStudyDetailPage() {
   // Route to appropriate detail component based on slug
   const renderCaseStudyDetail = () => {
     switch (slug) {
-      case "design-platform":
-        return <DesignPlatformDetail />;
-      case "advertising-platform":
-        return <AdvertisingPlatformDetail />;
+      case "recruitment-agent":
+        return <RecruitmentAgentDetail />;
+      case "learning-agent":
+        return <LearningAgentDetail />;
       default:
         return (
           <div className="min-h-screen flex items-center justify-center">
@@ -60,12 +60,12 @@ export function CaseStudyDetailPage() {
         <SEO
           title={caseStudyMeta.title}
           description={caseStudyMeta.description}
-          url={`https://www.stavrossymeonidis.dev/case-studies/${slug}`}
+          url={`https://www.digiworks.ai/solutions/${slug}`}
           type="article"
           image={caseStudyMeta.image}
           jsonLd={getCaseStudyStructuredData({
             ...caseStudyMeta,
-            url: `https://www.stavrossymeonidis.dev/case-studies/${slug}`
+            url: `https://www.digiworks.ai/solutions/${slug}`
           })}
         />
       )}

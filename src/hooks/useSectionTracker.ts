@@ -3,10 +3,9 @@ import { useNavigationStore, type SectionId } from '@/stores/navigationStore';
 
 const SECTIONS = [
   'home',
-  'how-i-work', 
-  'case-studies',
-  'skills',
-  'about-me',
+  'about-us', 
+  'solutions',
+  'why-us',
   'footer'
 ] as const;
 

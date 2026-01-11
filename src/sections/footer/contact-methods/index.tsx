@@ -1,13 +1,13 @@
 import { useState } from "react";
 import { Copy, Check, ExternalLink } from "lucide-react";
-import { GithubIcon } from '@/components/icons/socials/github-icon';
-import { LinkedinIcon } from '@/components/icons/socials/linkedin-icon';
+import { InstaIcon } from '@/components/icons/socials/insta-icon';
+import { XIcon } from '@/components/icons/socials/x-icon';
 import emailIcon from '../../../assets/email-icon.svg';
 
 export function ContactMethods() {
   const [copied, setCopied] = useState(false);
 
-  const email = "info@stavrossymeonidis.dev";
+  const email = "ai.digiworks@gmail.com";
 
   const handleCopyEmail = async () => {
     try {
@@ -19,12 +19,12 @@ export function ContactMethods() {
     }
   };
 
-  const handleLinkedInClick = () => {
-    window.open('https://www.linkedin.com/in/stav-symeonidis/', '_blank', 'noopener,noreferrer');
+  const handleInstaClick = () => {
+    window.open('https://www.instagram.com', '_blank', 'noopener,noreferrer');
   };
 
-  const handleGithubClick = () => {
-    window.open('https://github.com/techaras', '_blank', 'noopener,noreferrer');
+  const handleXClick = () => {
+    window.open('https://www.x.com', '_blank', 'noopener,noreferrer');
   };
 
   return (
@@ -53,15 +53,15 @@ export function ContactMethods() {
       {/* LinkedIn Row */}
       <div className="group flex items-center gap-4 p-4 rounded-2xl border border-border transition-all hover:border-[#555759] hover:transform hover:-translate-y-0.5">
         <div className="w-12 h-12 rounded-lg border border-border group-hover:border-[#555759] transition-colors flex items-center justify-center flex-shrink-0">
-          <LinkedinIcon className="w-6 h-6 text-background" />
+          <XIcon className="w-6 h-6 text-background" />
         </div>
         <span className="font-body text-foreground flex-1 text-left">
-          stav-symeonidis
+           digiworks-ai
         </span>
         <button
-          onClick={handleLinkedInClick}
+          onClick={handleXClick}
           className="w-10 h-10 rounded-lg flex items-center justify-center hover:bg-accent cursor-pointer transition-colors"
-          aria-label="Open LinkedIn profile"
+          aria-label="Open X profile"
         >
           <ExternalLink className="w-5 h-5 text-muted-foreground" />
         </button>
@@ -70,15 +70,15 @@ export function ContactMethods() {
       {/* GitHub Row */}
       <div className="group flex items-center gap-4 p-4 rounded-2xl border border-border transition-all hover:border-[#555759] hover:transform hover:-translate-y-0.5">
         <div className="w-12 h-12 rounded-lg border border-border group-hover:border-[#555759] transition-colors flex items-center justify-center flex-shrink-0">
-          <GithubIcon className="w-6 h-6 text-background" />
+          <InstaIcon className="w-6 h-6 text-background" />
         </div>
         <span className="font-body text-foreground flex-1 text-left">
-          @techaras
+          @digiworks
         </span>
         <button
-          onClick={handleGithubClick}
+          onClick={handleInstaClick}
           className="w-10 h-10 rounded-lg flex items-center justify-center hover:bg-accent cursor-pointer transition-colors"
-          aria-label="Open GitHub profile"
+          aria-label="Open Instagram profile"
         >
           <ExternalLink className="w-5 h-5 text-muted-foreground" />
         </button>

@@ -1,33 +1,31 @@
 import { create } from 'zustand';
 
 // Desktop Section IDs
-type DesktopSectionId = 'home' | 'how-i-work' | 'case-studies' | 'skills' | 'about-me';
+type DesktopSectionId = 'home' | 'about-us' | 'solutions' | 'why-us';
 
 // Mobile Section IDs  
-type MobileSectionId = 'home-mobile' | 'how-i-work-mobile' | 'case-studies-mobile' | 'skills-mobile' | 'about-me-mobile';
+type MobileSectionId = 'home-mobile' | 'about-us-mobile' | 'solutions-mobile' | 'why-us-mobile';
 
 // Combined Section IDs
 type SectionId = DesktopSectionId | MobileSectionId;
 
 // Navigation item names from the constants
-type NavigationItem = "Home" | "How I Work" | "Case Studies" | "Skills" | "About me";
+type NavigationItem = "Home" | "About Us" | "Solutions" | "Credibility";
 
 // Mapping from desktop section IDs to navigation item names
 const DESKTOP_SECTION_TO_NAV_MAP: Record<DesktopSectionId, NavigationItem> = {
   'home': "Home",
-  'how-i-work': "How I Work",
-  'case-studies': "Case Studies",
-  'skills': "Skills",
-  'about-me': "About me",
+  'about-us': "About Us",
+  'solutions': "Solutions",
+  'why-us': "Credibility",
 };
 
 // Mapping from mobile section IDs to navigation item names
 const MOBILE_SECTION_TO_NAV_MAP: Record<MobileSectionId, NavigationItem> = {
   'home-mobile': "Home",
-  'how-i-work-mobile': "How I Work",
-  'case-studies-mobile': "Case Studies",
-  'skills-mobile': "Skills",
-  'about-me-mobile': "About me",
+  'about-us-mobile': "About Us",
+  'solutions-mobile': "Solutions",
+  'why-us-mobile': "Credibility",
 };
 
 // Helper function to detect if we're on mobile

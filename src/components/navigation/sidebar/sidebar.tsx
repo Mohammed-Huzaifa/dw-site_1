@@ -14,7 +14,7 @@ import DevLogo from "@/assets/dev-logo.svg";
 export function Sidebar() {
   const [isOpen, setIsOpen] = useState(false);
 
-  const handleNavigationClick = () => {
+  const handleNavigationClick = (): void => {
     setIsOpen(false); // Close the sidebar when any navigation item is clicked
   };
 

@@ -106,7 +106,7 @@ export function ContactForm() {
         </label>
         <textarea
           name="message"
-          placeholder="Tell me about your project..."
+          placeholder="Tell us about your agent requirements..."
           rows={8}
           required
           className="w-full px-4 py-3 bg-background border border-border rounded-lg font-body text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-ring transition-colors resize-none"

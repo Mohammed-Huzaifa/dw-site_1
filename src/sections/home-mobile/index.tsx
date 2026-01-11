@@ -35,18 +35,18 @@ export function MobileHome() {
                   duration={1.5}
                   spread={5}
               >
-                  STREAMLINED OPERATIONS
+                  AGENTIC INTELLIGENCE
               </TextShimmer>
           </h1>
     
           {/* Title */}
           <h2 className="font-body font-light text-[#b3b3b3] text-center text-[clamp(0.7rem,3vw,1rem)] tracking-[0.4em] mb-6 uppercase relative z-10">
-            FULL-STACK DEVELOPER
+            SMART COWORKERS
           </h2>
     
           {/* Description Paragraph */}
           <p className="font-body text-center text-base leading-relaxed text-[#b3b3b3] max-w-sm mb-10 relative z-10">
-            Patent-winning full-stack developer who combines technical expertise with deep business understanding.
+            Deploy specialized AI Coworkers that integrate seamlessly to launch and scale intelligent automation enterprise-wide.
           </p>
 
           {/* Connect Button */}

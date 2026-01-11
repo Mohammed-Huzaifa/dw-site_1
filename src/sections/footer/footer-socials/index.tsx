@@ -1,32 +1,32 @@
-import { GithubIcon } from '@/components/icons/socials/github-icon';
-import { LinkedinIcon } from '@/components/icons/socials/linkedin-icon';
+import { InstaIcon } from '@/components/icons/socials/insta-icon';
+import { XIcon } from '@/components/icons/socials/x-icon';
 
 export function FooterSocials() {
-  const handleGithubClick = () => {
-    window.open('https://github.com/techaras', '_blank', 'noopener,noreferrer');
+  const handleInstaClick = () => {
+    window.open('https://www.instagram.com', '_blank', 'noopener,noreferrer');
   };
 
-  const handleLinkedInClick = () => {
-    window.open('https://www.linkedin.com/in/stav-symeonidis/', '_blank', 'noopener,noreferrer');
+  const handleXClick = () => {
+    window.open('https://www.x.com', '_blank', 'noopener,noreferrer');
   };
 
   return (
     <div className="flex items-center gap-6">
       <button 
-        onClick={handleGithubClick}
+        onClick={handleInstaClick}
         className="font-body text-sm text-muted-foreground hover:text-foreground transition-colors cursor-pointer flex items-center gap-2"
-        aria-label="Visit GitHub profile"
+        aria-label="Visit Instagram profile"
       >
-        <GithubIcon className="w-4 h-4" />
-        Github
+        <InstaIcon className="w-4 h-4" />
+        
       </button>
       <button 
-        onClick={handleLinkedInClick}
+        onClick={handleXClick}
         className="font-body text-sm text-muted-foreground hover:text-foreground transition-colors cursor-pointer flex items-center gap-2"
-        aria-label="Visit LinkedIn profile"
+        aria-label="Visit X profile"
       >
-        <LinkedinIcon className="w-4 h-4" />
-        LinkedIn
+        <XIcon className="w-4 h-4" />
+        
       </button>
     </div>
   );

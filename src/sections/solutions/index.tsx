@@ -1,0 +1,23 @@
+import { TransitionLayout } from './transition-layout';
+
+export function Solutions() {
+  return (
+    <section 
+      id="solutions" 
+      className="py-32 px-6 md:px-12 lg:px-16"
+    >
+      <div className="w-full max-w-7xl mx-auto">
+        {/* Section Title - Now gets pinned with the rest */}
+        <div className="text-center mb-16">
+          <h2 className="font-body text-lg font-light text-foreground mb-4">
+            SOLUTIONS
+          </h2>
+          <p className="font-heading text-5xl text-foreground">
+            Curated Work
+          </p>
+        </div>
+        <TransitionLayout />
+      </div>
+    </section>
+  );
+}
